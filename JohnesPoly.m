@@ -75,7 +75,7 @@ end
 
 
 
-function w = writhe(a) % Finds the writhe of the shared crossings witch is the linking number.
+function w = writhe(a) % Finds the writhe of the crossings.
 l=size(a);
 w=0;
 for i = 1:l(1)
