@@ -24,11 +24,11 @@ while length(pairs)~=0 % Connects the pairs by finding the numbers they share wi
     n=pairs(found(1),2/found(2));
     pairs(found(1),:)=[];
     if k > 1 % Sets the next value in loops to continue the string of connected values it is building.
-        loops(k,length(unique(loops(k,:))-1))=n;
+        loops(k,length(unique(loops(k,:))))=n;
     else
         loops(k,end+1)=n;
     end
-    if (k == 1 && (loops(k,end) == loops(k,1) || loops(k,end) == loops(k,2))) || (k ~= 1 && (loops(k,length(unique(loops(k,:)))-1) == loops(k,1) || loops(k,length(unique(loops(k,:)))-1) == loops(k,2)))% Checks if the string has completed by checking if a number has been repeated.
+    if (k == 1 && (loops(k,end) == loops(k,1) || loops(k,end) == loops(k,2))) || (k ~= 1 && (loops(k,length(unique(loops(k,:)))) == loops(k,1) || loops(k,length(unique(loops(k,:)))) == loops(k,2)))% Checks if the string has completed by checking if a number has been repeated.
         k=k+1; % Starts a new string.
         if len(1)==1
             break
