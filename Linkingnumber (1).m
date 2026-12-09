@@ -28,7 +28,7 @@ while length(pairs)~=0 % Connects the pairs by finding the numbers they share wi
     else
         loops(k,end+1)=n;
     end
-    if (k == 1 && (loops(k,end) == loops(k,1) || loops(k,end) == loops(k,2))) || (k ~= 1 && (loops(k,length(unique(loops(k,:)))) == loops(k,1) || loops(k,length(unique(loops(k,:)))) == loops(k,2)))% Checks if the string has completed by checking if a number has been repeated.
+    if (k == 1 && (loops(k,end) == loops(k,1) || loops(k,end) == loops(k,2))) || (k ~= 1 && (loops(k,length(unique(loops(k,:)))) == loops(k,1) || loops(k,length(unique(loops(k,:)))) == loops(k,2))) || ((k ~= 1 && loops(k,end) ~= 0) && (loops(k,end) == loops(k,1) || loops(k,end) == loops(k,2)))% Checks if the string has completed by checking if a number has been repeated.
         k=k+1; % Starts a new string.
         if len(1)==1
             break
